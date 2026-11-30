@@ -1,0 +1,2 @@
+s = "I Like Python"
+print(s.replace(" Python", ", Like Python"))
